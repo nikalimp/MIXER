@@ -1,6 +1,6 @@
 {
  "site": "https://mixerekb.ru/",
- "generated": "2026-12-05T05:40:24.291Z",
+ "generated": "2026-12-05T13:12:23.925Z",
  "period": {
   "current": [
    "2026-11-05",
@@ -387,7 +387,7 @@
    "indexingState": "INDEXING_ALLOWED",
    "robotsTxtState": "ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-11-14T04:39:36Z",
+   "lastCrawlTime": "2026-12-05T08:07:00Z",
    "googleCanonical": "https://mixerekb.ru/privacy-policy/",
    "userCanonical": "https://mixerekb.ru/privacy-policy/",
    "crawledAs": "MOBILE",
