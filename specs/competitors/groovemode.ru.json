@@ -1,0 +1,101 @@
+{
+ "host": "groovemode.ru",
+ "date": "2026-12-05",
+ "url": "https://groovemode.ru/",
+ "title": "Школа диджеинга в Екатеринбурге | Groovemode Dj School⭐",
+ "description": "Обучение диджеингу с нуля в лучшей школе DJ Екатеринбурга ✔ Опытные наставники ✔ Современное музыкальное оборудование ✔ Groovemode Dj School",
+ "h1": "GROOVEMODE",
+ "channels": [
+  "Telegram",
+  "VK",
+  "YouTube",
+  "Rutube",
+  "Instagram",
+  "WhatsApp",
+  "TikTok",
+  "Pinterest",
+  "hh.ru",
+  "Behance"
+ ],
+ "counters": [
+  "Яндекс Метрика",
+  "Google Analytics"
+ ],
+ "widgets": [
+  "Блог/статьи"
+ ],
+ "schema": [
+  "Organization",
+  "PostalAddress",
+  "WebSite"
+ ],
+ "llms": false,
+ "generator": "Tilda",
+ "sitemap": true,
+ "pagesCount": 12,
+ "fresh90": 0,
+ "sections": [
+  [
+   "/kak_stat_dj",
+   1
+  ],
+  [
+   "/bruss_b_day",
+   1
+  ],
+  [
+   "/",
+   1
+  ],
+  [
+   "/kurs_dj_basic",
+   1
+  ],
+  [
+   "/chto_takoye_remix",
+   1
+  ],
+  [
+   "/kursy_dj",
+   1
+  ],
+  [
+   "/zapis_muziki",
+   1
+  ],
+  [
+   "/kurs_dj_basic_pro",
+   1
+  ],
+  [
+   "/kurs_dj_pro",
+   1
+  ],
+  [
+   "/vecherynki",
+   1
+  ],
+  [
+   "/contacts",
+   1
+  ],
+  [
+   "/blog",
+   1
+  ]
+ ],
+ "pages": [
+  "https://groovemode.ru/kak_stat_dj/",
+  "https://groovemode.ru/bruss_b_day/",
+  "https://groovemode.ru/",
+  "https://groovemode.ru/kurs_dj_basic/",
+  "https://groovemode.ru/chto_takoye_remix/",
+  "https://groovemode.ru/kursy_dj/",
+  "https://groovemode.ru/zapis_muziki/",
+  "https://groovemode.ru/kurs_dj_basic_pro/",
+  "https://groovemode.ru/kurs_dj_pro/",
+  "https://groovemode.ru/vecherynki/",
+  "https://groovemode.ru/contacts/",
+  "https://groovemode.ru/blog/"
+ ]
+}

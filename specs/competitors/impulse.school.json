@@ -1,0 +1,126 @@
+{
+ "host": "impulse.school",
+ "date": "2026-12-05",
+ "url": "https://impulse.school/",
+ "title": "Школа диджеинга в Санкт-Петербурге — курсы диджеев Impulse | Пробное занятие бесплатно",
+ "description": "Индивидуальные курсы диджеинга в Санкт-Петербурге, ул. Правды 1/11. Первое занятие бесплатно. Обучение с нуля на оборудовании Pioneer.",
+ "h1": "Школа диджеингаImpulse",
+ "channels": [
+  "Telegram",
+  "VK",
+  "Яндекс Карты"
+ ],
+ "counters": [
+  "Яндекс Метрика",
+  "VK пиксель"
+ ],
+ "widgets": [
+  "Отзывы",
+  "Блог/статьи"
+ ],
+ "schema": [
+  "PostalAddress",
+  "City",
+  "GeoCoordinates",
+  "OpeningHoursSpecification",
+  "Organization"
+ ],
+ "llms": false,
+ "generator": "Tilda",
+ "sitemap": true,
+ "pagesCount": 41,
+ "fresh90": 25,
+ "sections": [
+  [
+   "/blog",
+   5
+  ],
+  [
+   "/track10days_2020",
+   1
+  ],
+  [
+   "/tyumen",
+   1
+  ],
+  [
+   "/privacy_ekb",
+   1
+  ],
+  [
+   "/privacy_chlb",
+   1
+  ],
+  [
+   "/landcourses",
+   1
+  ],
+  [
+   "/landvinyl",
+   1
+  ],
+  [
+   "/landcd",
+   1
+  ],
+  [
+   "/landfl",
+   1
+  ],
+  [
+   "/landableton",
+   1
+  ],
+  [
+   "/x-mas",
+   1
+  ],
+  [
+   "/sound",
+   1
+  ]
+ ],
+ "pages": [
+  "https://impulse.school/track10days_2020",
+  "https://impulse.school/tyumen",
+  "https://impulse.school/privacy_ekb",
+  "https://impulse.school/privacy_chlb",
+  "https://impulse.school/landcourses",
+  "https://impulse.school/landvinyl",
+  "https://impulse.school/landcd",
+  "https://impulse.school/landfl",
+  "https://impulse.school/landableton",
+  "https://impulse.school/x-mas",
+  "https://impulse.school/sound",
+  "https://impulse.school/bonusblock8",
+  "https://impulse.school/resonatorsessions",
+  "https://impulse.school/test_lesson",
+  "https://impulse.school/tmn",
+  "https://impulse.school/ekbdj",
+  "https://impulse.school/chlb",
+  "https://impulse.school/openlesson",
+  "https://impulse.school/privacyf",
+  "https://impulse.school/",
+  "https://impulse.school/privacy_spb",
+  "https://impulse.school/soglasye_spb",
+  "https://impulse.school/city",
+  "https://impulse.school/soglasye_tyumen",
+  "https://impulse.school/privacy_tyumen",
+  "https://impulse.school/soglasye_ekb",
+  "https://impulse.school/ekaterinburg",
+  "https://impulse.school/soglasye_chlb",
+  "https://impulse.school/chelyabinsk",
+  "https://impulse.school/castingspb",
+  "https://impulse.school/dvizhtv",
+  "https://impulse.school/dj_3990",
+  "https://impulse.school/dj_5990",
+  "https://impulse.school/oferta",
+  "https://impulse.school/techniki2",
+  "https://impulse.school/djtechniki",
+  "https://impulse.school/blog",
+  "https://impulse.school/blog/tpost/koleso-kamelota-garmonicheskoe-svedenie",
+  "https://impulse.school/blog/tpost/kak-stat-didzheem-s-nulya",
+  "https://impulse.school/blog/tpost/didzheyskiy-pult-dlya-nachinayushchih",
+  "https://impulse.school/blog/tpost/programmy-dlya-didzheya"
+ ]
+}

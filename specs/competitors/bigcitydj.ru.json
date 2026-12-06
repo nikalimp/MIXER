@@ -1,0 +1,48 @@
+{
+ "host": "bigcitydj.ru",
+ "date": "2026-12-05",
+ "url": "https://bigcitydj.ru/",
+ "title": "Big City DJ School — Курсы диджеинга в Екатеринбурге",
+ "description": "Big City DJ School — индивидуальные курсы диджеинга и вокала в Екатеринбурге. Практика на топовом оборудовании, онлайн-программы, аренда студии и поддержка выступлений.",
+ "h1": "DJ школа, которая выводит на сцену",
+ "channels": [
+  "Telegram",
+  "VK",
+  "WhatsApp"
+ ],
+ "counters": [],
+ "widgets": [
+  "Онлайн-запись",
+  "Отзывы",
+  "Кейсы/портфолио",
+  "Цены на сайте"
+ ],
+ "schema": [
+  "MusicSchool",
+  "PostalAddress",
+  "Brand"
+ ],
+ "llms": true,
+ "generator": "",
+ "sitemap": true,
+ "pagesCount": 6,
+ "fresh90": 0,
+ "sections": [
+  [
+   "/legal",
+   5
+  ],
+  [
+   "/",
+   1
+  ]
+ ],
+ "pages": [
+  "https://bigcitydj.ru/",
+  "https://bigcitydj.ru/legal/privacy.html",
+  "https://bigcitydj.ru/legal/offer.html",
+  "https://bigcitydj.ru/legal/cookies.html",
+  "https://bigcitydj.ru/legal/consents.html",
+  "https://bigcitydj.ru/legal/requisites.html"
+ ]
+}

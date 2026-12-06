@@ -1,0 +1,49 @@
+{
+ "host": "technocube-rus.ru",
+ "date": "2026-12-05",
+ "url": "https://technocube-rus.ru/",
+ "title": "Школа DJ и электронной музыки Пермь Екатеринбург",
+ "description": "Курсы DJ, обучение диджеингу и написание электронной музыки, продюсерский центр Пермь Екатеринбург",
+ "h1": "ШКОЛА DJ и электронной музыкистудия звукозаписи",
+ "channels": [
+  "Telegram",
+  "VK"
+ ],
+ "counters": [],
+ "widgets": [],
+ "schema": [],
+ "llms": false,
+ "generator": "Tilda",
+ "sitemap": true,
+ "pagesCount": 5,
+ "fresh90": 2,
+ "sections": [
+  [
+   "/old",
+   1
+  ],
+  [
+   "/",
+   1
+  ],
+  [
+   "/page89712996.html",
+   1
+  ],
+  [
+   "/page90818186.html",
+   1
+  ],
+  [
+   "/iosandrioid",
+   1
+  ]
+ ],
+ "pages": [
+  "https://technocube-rus.ru/old",
+  "https://technocube-rus.ru/",
+  "https://technocube-rus.ru/page89712996.html",
+  "https://technocube-rus.ru/page90818186.html",
+  "https://technocube-rus.ru/iosandrioid"
+ ]
+}
