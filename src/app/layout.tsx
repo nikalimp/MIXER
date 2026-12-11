@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/json-ld";
 import { graph, orgSchema, websiteSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  authors: [{ name: site.name }],
   metadataBase: new URL(site.url),
   title: { default: site.title, template: `%s — ${site.brandLine}` },
   description: site.description,
