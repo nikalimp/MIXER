@@ -10,6 +10,16 @@ import { FaqList } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema, graph, orgId } from "@/lib/schema";
 
+const graffitiSizes: Record<string, { width: number; height: number }> = {
+  "throwup-zero": { width: 757, height: 389 },
+  "throwup-lvlup": { width: 930, height: 359 },
+  "throwup-mix": { width: 570, height: 377 },
+  "throwup-b2b": { width: 610, height: 392 },
+  "tag-dierouzze": { width: 727, height: 287 },
+  "tag-klen": { width: 371, height: 319 },
+  "tag-yunpronto": { width: 686, height: 365 },
+};
+
 // Главная — spec §5 (v0.3): шапка на десктопе, логотип во всю ширину, пульт, секции bento, форма внизу.
 export default function Home() {
   const a = site.contacts.address;
@@ -70,7 +80,7 @@ export default function Home() {
         <div className="bento bento-courses reveal-stagger">
           {home.courses.map((c, i) => (
             <article key={c.slug} className={`tile ${i === 0 ? "tile-blue course-big" : "tile-white"} course`}>
-              <img className="course-graf spray" src={`/graffiti/throwup-${c.graffiti}.svg`} alt="" loading="lazy" />
+              <img className="course-graf spray" {...graffitiSizes["throwup-" + c.graffiti]} src={`/graffiti/throwup-${c.graffiti}.svg`} alt="" loading="lazy" />
               <p className="eyebrow">{c.forWhom}</p>
               <h3 className="h3">Курс «{c.name}»</h3>
               <ul className="chips">{c.specs.map((s) => <li key={s}>{s}</li>)}</ul>
@@ -90,7 +100,7 @@ export default function Home() {
             <article key={t.name} className="tile tile-white teacher">
               <div className="teacher-ph">
                 <img src={t.photo} alt={`${t.name} — ${t.role.toLowerCase()} MIXER`} width={800} height={1000} loading="lazy" />
-                <img className="teacher-tag spray" src={`/graffiti/tag-${t.photo.match(/teacher-(\w+)/)![1]}.svg`} alt="" loading="lazy" />
+                <img className="teacher-tag spray" {...graffitiSizes["tag-" + t.photo.match(/teacher-(\w+)/)![1]]} src={`/graffiti/tag-${t.photo.match(/teacher-(\w+)/)![1]}.svg`} alt="" loading="lazy" />
               </div>
               <div className="teacher-info">
                 <h3 className="h3">{t.name}</h3>
