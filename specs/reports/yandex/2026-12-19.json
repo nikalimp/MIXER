@@ -1,0 +1,1161 @@
+{
+ "host": "mixerekb.ru",
+ "generated": "2026-12-19T09:57:54.593Z",
+ "period": [
+  "2026-11-21",
+  "2026-12-18"
+ ],
+ "webmaster": {
+  "host": "https://mixerekb.ru/",
+  "sitemapAdded": {
+   "url": "https://mixerekb.ru/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://mixerekb.ru/ verified=true"
+  ],
+  "summary": {
+   "sqi": 0,
+   "excluded_pages_count": 0,
+   "searchable_pages_count": 1,
+   "site_problems": {}
+  },
+  "queries": {
+   "count": 0,
+   "queries": [],
+   "date_from": "2026-11-21",
+   "date_to": "2026-12-15"
+  },
+  "history": {
+   "indicators": {
+    "TOTAL_SHOWS": [
+     {
+      "date": "2026-11-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-24T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-25T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-26T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-27T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 12
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 0
+     }
+    ],
+    "TOTAL_CLICKS": [
+     {
+      "date": "2026-11-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-24T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-25T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-26T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-27T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "indexing": {
+   "indicators": {
+    "HTTP_2XX": [
+     {
+      "date": "2026-11-29T23:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-02T18:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-04T03:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-06T19:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-11T13:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-12T16:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-14T21:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-16T21:00:00.000+03:00",
+      "value": 3
+     }
+    ]
+   }
+  },
+  "inSearch": {
+   "history": [
+    {
+     "date": "2026-12-14T17:30:01.923+03:00",
+     "value": 1
+    }
+   ]
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114227234,
+   "site": "mixerekb.ru",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    172,
+    148,
+    32.55813953,
+    64.51162791
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      92,
+      85,
+      47.82608696,
+      42.56521739
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      27,
+      24,
+      25.92592593,
+      131.62962963
+     ]
+    },
+    {
+     "key": "Social network traffic",
+     "values": [
+      27,
+      23,
+      7.40740741,
+      49
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      26,
+      20,
+      11.53846154,
+      88.57692308
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    80,
+    66,
+    15,
+    89.75
+   ],
+   "rows": [
+    {
+     "key": "google.com",
+     "values": [
+      23,
+      17,
+      13.04347826,
+      92.7826087
+     ]
+    },
+    {
+     "key": "stayaekb.ru",
+     "values": [
+      22,
+      19,
+      9.09090909,
+      160.95454545
+     ]
+    },
+    {
+     "key": "l.instagram.com",
+     "values": [
+      18,
+      15,
+      5.55555556,
+      43
+     ]
+    },
+    {
+     "key": "away.vk.ru",
+     "values": [
+      5,
+      5,
+      20,
+      95.6
+     ]
+    },
+    {
+     "key": "yandex.ru",
+     "values": [
+      3,
+      3,
+      0,
+      56.33333333
+     ]
+    },
+    {
+     "key": "dataindex.pro",
+     "values": [
+      2,
+      2,
+      100,
+      2.5
+     ]
+    },
+    {
+     "key": "link.2gis.ru",
+     "values": [
+      2,
+      2,
+      0,
+      22.5
+     ]
+    },
+    {
+     "key": "m.facebook.com",
+     "values": [
+      2,
+      2,
+      0,
+      15.5
+     ]
+    },
+    {
+     "key": "aicrawler.store",
+     "values": [
+      1,
+      1,
+      100,
+      1
+     ]
+    },
+    {
+     "key": "aimanhunt.online",
+     "values": [
+      1,
+      1,
+      100,
+      2
+     ]
+    },
+    {
+     "key": "otzywy.com",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "ai": [],
+  "landing": {
+   "totals": [
+    173,
+    149,
+    32.94797688,
+    64.13872832
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      172,
+      148,
+      32.55813953,
+      64.51162791
+     ]
+    },
+    {
+     "key": "/privacy-policy/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    261,
+    219,
+    41.76245211,
+    60.62452107
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      259,
+      217,
+      41.31274131,
+      61.09266409
+     ]
+    },
+    {
+     "key": "/privacy-policy/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    173,
+    149
+   ],
+   "rows": [
+    {
+     "key": "2026-11-21",
+     "values": [
+      42,
+      39
+     ]
+    },
+    {
+     "key": "2026-11-22",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-11-23",
+     "values": [
+      10,
+      10
+     ]
+    },
+    {
+     "key": "2026-11-24",
+     "values": [
+      9,
+      9
+     ]
+    },
+    {
+     "key": "2026-11-25",
+     "values": [
+      4,
+      2
+     ]
+    },
+    {
+     "key": "2026-11-26",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-11-27",
+     "values": [
+      11,
+      11
+     ]
+    },
+    {
+     "key": "2026-11-28",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-11-29",
+     "values": [
+      4,
+      3
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      7,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-01",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      5,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-05",
+     "values": [
+      4,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-06",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-07",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-12-09",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-10",
+     "values": [
+      7,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-11",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-12",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-13",
+     "values": [
+      10,
+      10
+     ]
+    },
+    {
+     "key": "2026-12-14",
+     "values": [
+      8,
+      8
+     ]
+    },
+    {
+     "key": "2026-12-15",
+     "values": [
+      2,
+      2
+     ]
+    },
+    {
+     "key": "2026-12-16",
+     "values": [
+      7,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-17",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-18",
+     "values": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    207
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      75
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      53
+     ]
+    },
+    {
+     "key": "Social network traffic",
+     "values": [
+      48
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      31
+     ]
+    }
+   ]
+  },
+  "leads": {
+   "goals": [
+    {
+     "id": 681439543,
+     "name": "Заявка с формы (lead_form)"
+    },
+    {
+     "id": 681439800,
+     "name": "Заявка после игры (lead_game)"
+    },
+    {
+     "id": 683012051,
+     "name": "Автоцель: отправка формы"
+    },
+    {
+     "id": 685919566,
+     "name": "Игра: кнопка записи после победы (mix_cta)"
+    }
+   ],
+   "bySource": {
+    "totals": [
+     2,
+     5,
+     8,
+     26
+    ],
+    "rows": [
+     {
+      "key": "Direct traffic",
+      "values": [
+       2,
+       0,
+       2,
+       10
+      ]
+     },
+     {
+      "key": "Link traffic",
+      "values": [
+       0,
+       2,
+       2,
+       8
+      ]
+     },
+     {
+      "key": "Search engine traffic",
+      "values": [
+       0,
+       1,
+       1,
+       5
+      ]
+     },
+     {
+      "key": "Social network traffic",
+      "values": [
+       0,
+       2,
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "byLanding": {
+    "totals": [
+     2,
+     5,
+     8,
+     26
+    ],
+    "rows": [
+     {
+      "key": "/",
+      "values": [
+       2,
+       5,
+       8,
+       26
+      ]
+     }
+    ]
+   },
+   "daily": {
+    "totals": [
+     2,
+     5,
+     8,
+     26
+    ],
+    "rows": [
+     {
+      "key": "2026-11-21",
+      "values": [
+       0,
+       0,
+       0,
+       2
+      ]
+     },
+     {
+      "key": "2026-11-22",
+      "values": [
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "key": "2026-11-24",
+      "values": [
+       0,
+       1,
+       1,
+       6
+      ]
+     },
+     {
+      "key": "2026-11-29",
+      "values": [
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "key": "2026-12-02",
+      "values": [
+       0,
+       1,
+       2,
+       1
+      ]
+     },
+     {
+      "key": "2026-12-09",
+      "values": [
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "key": "2026-12-10",
+      "values": [
+       0,
+       0,
+       0,
+       2
+      ]
+     },
+     {
+      "key": "2026-12-11",
+      "values": [
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "key": "2026-12-12",
+      "values": [
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "key": "2026-12-13",
+      "values": [
+       1,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "key": "2026-12-14",
+      "values": [
+       0,
+       0,
+       0,
+       4
+      ]
+     },
+     {
+      "key": "2026-12-16",
+      "values": [
+       0,
+       0,
+       0,
+       3
+      ]
+     },
+     {
+      "key": "2026-12-17",
+      "values": [
+       0,
+       1,
+       1,
+       3
+      ]
+     }
+    ]
+   },
+   "byLanding90": {
+    "totals": [
+     3,
+     5,
+     8,
+     29
+    ],
+    "rows": [
+     {
+      "key": "/",
+      "values": [
+       3,
+       5,
+       8,
+       29
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
