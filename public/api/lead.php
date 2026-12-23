@@ -38,6 +38,26 @@ $text = "🎛 Заявка MIXER\n"
   . "Согласие на обработку ПДн: да\n"
   . "Время: " . date('d.m.Y H:i', time() + 5 * 3600) . " (Екб)";
 
+// Запись копии заявки на сервер в РФ (152-ФЗ) для кабинета cabinet.nikalimp.ru
+$host = strtolower(preg_replace('/^www\./i', '', explode(':', (string)($_SERVER['HTTP_HOST'] ?? 'mixerekb.ru'))[0]));
+if (!preg_match('/^[a-z0-9.-]+$/', $host)) { $host = 'mixerekb.ru'; }
+$leadsDir = dirname(__DIR__, 3) . '/leads/projects';
+if (!is_dir($leadsDir)) { @mkdir($leadsDir, 0700, true); }
+$contactParts = array_filter([$phone, $tg, $email]);
+$page = $clean('page', 200);
+if ($page === '') { $page = (string)(parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_PATH) ?: '/'); }
+$leadRecord = [
+  'time'    => date('c'),
+  'name'    => $name,
+  'contact' => implode(' · ', $contactParts),
+  'site'    => $host,
+  'task'    => '',
+  'offer'   => $source ?: 'Форма на сайте',
+  'page'    => $page,
+  'ip'      => $ip,
+];
+@file_put_contents($leadsDir . '/' . $host . '.jsonl', json_encode($leadRecord, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n", FILE_APPEND | LOCK_EX);
+
 $sent = false;
 if (!empty($cfg['tg_token']) && !empty($cfg['tg_chat'])) {
   foreach ((array)$cfg['tg_chat'] as $chat) {
