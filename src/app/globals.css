@@ -395,3 +395,9 @@
 @media (min-width: 640px) { .eq:last-child .hs-tip { left: auto; right: calc(100% + 10px); } } /* правая плитка — подсказки влево, не за край экрана */
 @media (min-width: 640px) { .eq-title + .eq .hs-tip { left: calc(100% + 10px); right: auto; } } /* левая плитка — подсказки вправо */
 .eq:focus-within, .eq:hover { z-index: 10; } /* открытая подсказка поверх соседних плиток */
+
+/* ---------- Внутренние страницы (/studio/, /materials/) ---------- */
+.page-hero-tile { display: grid; gap: clamp(14px, 1.8vw, 22px); }
+.back-link { font-size: 13px; text-decoration: underline; text-underline-offset: 3px; width: fit-content; }
+.page-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.steps-dark li::before { background: var(--muted); color: var(--foreground); }

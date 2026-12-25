@@ -75,6 +75,40 @@ export function articleSchema(p: { slug: string; title: string; description: str
   };
 }
 
+export function serviceSchemas(
+  items: { name: string; description: string; priceRub?: number; url: string }[],
+) {
+  return items.map((s) => ({
+    "@type": "Service",
+    name: s.name,
+    description: s.description,
+    provider: { "@id": orgId },
+    areaServed: site.areaServed,
+    url: `${site.url}${s.url}`,
+    ...(s.priceRub
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: s.priceRub,
+            priceCurrency: "RUB",
+            availability: "https://schema.org/InStock",
+            url: `${site.url}${s.url}`,
+          },
+        }
+      : {}),
+  }));
+}
+
+export function teacherSchemas(items: { name: string; role: string; years: string }[]) {
+  return items.map((t) => ({
+    "@type": "Person",
+    name: t.name,
+    jobTitle: t.role,
+    description: `${t.role} школы диджеинга MIXER, опыт ${t.years}.`,
+    worksFor: { "@id": orgId },
+  }));
+}
+
 export function graph(...nodes: (Record<string, unknown> | null | false | undefined)[]) {
   return { "@context": "https://schema.org", "@graph": nodes.filter(Boolean) };
 }

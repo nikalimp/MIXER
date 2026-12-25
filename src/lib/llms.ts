@@ -21,10 +21,15 @@ export function llmsTxt() {
 
 > ${home.answer}
 
+## Страницы сайта
+- [Главная — курсы диджеинга в Екатеринбурге](${site.url}/)
+- [Аренда диджейской студии, счастливые часы и разовые занятия](${site.url}/studio/)
+- [Полезные материалы и бесплатные программы для диджеев](${site.url}/materials/)
+
 ## Курсы
 ${home.courses.map((c) => `- Курс «${c.name}»: ${c.forWhom.toLowerCase()}; ${c.specs.join(", ")}.${c.price ? ` Цена: ${c.price}.` : ""}`).join("\n")}
 
-## Дополнительные услуги
+## Дополнительные услуги (${site.url}/studio/)
 ${home.services.map((s) => `- ${s.name}${s.note ? ` (${s.note})` : ""}: ${s.price}`).join("\n")}
 
 ## Преподаватели
@@ -32,7 +37,10 @@ ${home.teachers.map((t) => `- ${t.name} — ${t.role.toLowerCase()}, ${t.years} 
 
 ## Оборудование
 ${home.equipment.map((e) => `- Pioneer ${e.name} (${e.kind.toLowerCase()})`).join("\n")}
-${site.features.materials && materials.length ? `\n## Полезные материалы\n${materials.map((m) => `- [${m.title}](${m.url}): ${m.description}`).join("\n")}\n` : ""}
+
+## Полезные материалы (${site.url}/materials/)
+${materials.map((m) => `- [${m.title}](${m.url}): ${m.description}`).join("\n")}
+
 ## Как получить пробное занятие бесплатно
 Сведи трек в игре на главной странице: нажми «Начать», а потом «Свести», когда таймер дойдёт до нуля, с точностью до 1 секунды — откроется форма записи на бесплатное пробное занятие.
 

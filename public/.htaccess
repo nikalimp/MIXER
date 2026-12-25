@@ -9,8 +9,6 @@ ErrorDocument 404 /404.html
 RewriteEngine On
 # 301 переноса — сюда, по одному правилу на старый адрес (карта из specs/02-spec.md):
 # RewriteRule ^old-page/?$ /new-page/ [R=301,L]
-# v0.6: раздела «Полезное» больше нет
-RewriteRule ^materials/?$ / [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>

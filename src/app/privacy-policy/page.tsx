@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Политика обработки персональных данных",
   description: `Как ${site.brandLine} обрабатывает и защищает персональные данные посетителей сайта.`,
   alternates: { canonical: "/privacy-policy/" },
+  robots: { index: false, follow: true },
 };
 
 // Типовая политика по 152-ФЗ, собирается из реквизитов в src/content/site.ts.
