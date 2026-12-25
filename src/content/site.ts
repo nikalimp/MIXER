@@ -55,7 +55,7 @@ export const site = {
     openingHours: [] as { days: string[]; opens: string; closes: string }[],
   },
 
-  cta: { label: "Записаться", href: "#form" },
+  cta: { label: "Записаться", href: "/#form" },
 
   legal: {
     inn: "667801277107",
@@ -96,7 +96,7 @@ export const nav = [
   { href: "/#about", label: "О школе" },
   { href: "/#courses", label: "Курсы" },
   { href: "/#team", label: "Преподаватели" },
-  { href: "/#studio", label: "Услуги" },
-  ...(site.features.materials ? [{ href: "/#materials", label: "Полезное" }] : []),
+  { href: "/studio/", label: "Студия" },
+  { href: "/materials/", label: "Полезное" },
   { href: "/#contacts", label: "Контакты" },
 ];

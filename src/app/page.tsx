@@ -8,7 +8,7 @@ import { HeroLogo } from "@/components/hero-logo";
 import { LeadForm } from "@/components/lead-form";
 import { FaqList } from "@/components/faq";
 import { JsonLd } from "@/components/json-ld";
-import { faqSchema, graph, orgId } from "@/lib/schema";
+import { faqSchema, graph, orgId, serviceSchemas, teacherSchemas } from "@/lib/schema";
 
 const graffitiSizes: Record<string, { width: number; height: number }> = {
   "throwup-zero": { width: 757, height: 389 },
@@ -31,9 +31,15 @@ export default function Home() {
     inLanguage: "ru",
     hasCourseInstance: { "@type": "CourseInstance", courseMode: "onsite", location: `${a.city}, ${a.street}`, courseWorkload: c.specs.join(", ") },
   }));
+  const studioServiceSchema = serviceSchemas([
+    { name: "Разовое занятие по диджеингу", description: "Индивидуальное часовое занятие с преподавателем MIXER в Екатеринбурге.", priceRub: 3500, url: "/studio/" },
+    { name: "Аренда диджейской студии", description: "Самостоятельная практика в студии MIXER на Pioneer CDJ-2000NXS2 и DJM-900NXS2.", priceRub: 2500, url: "/studio/" },
+    { name: "Счастливые часы в диджей-студии", description: "Утренняя аренда диджейской студии с 10:00 до 12:00.", priceRub: 1000, url: "/studio/" },
+    { name: "Запись аудио и видео диджей-сета", description: "Запись аудио и видео выступления в студии MIXER.", url: "/studio/" },
+  ]);
   return (
     <>
-      <JsonLd data={graph(faqSchema(home.faq), ...courseSchema)} />
+      <JsonLd data={graph(faqSchema(home.faq), ...courseSchema, ...teacherSchemas(home.teachers), ...studioServiceSchema)} />
 
       {/* Первый экран */}
       <section className="hero" id="top" aria-labelledby="h1">
@@ -73,9 +79,12 @@ export default function Home() {
 
       {/* Курсы */}
       <section className="sec" id="courses" aria-labelledby="courses-h">
-        <div className="sec-title reveal g-wrap">
-          <h2 id="courses-h" className="h2">Курсы</h2>
-          <img className="g g-star" src="/graffiti/doodle-star.svg" alt="" width={160} height={160} loading="lazy" />
+        <div className="sec-head reveal">
+          <div className="g-wrap">
+            <h2 id="courses-h" className="h2">Курсы</h2>
+            <img className="g g-star" src="/graffiti/doodle-star.svg" alt="" width={160} height={160} loading="lazy" />
+          </div>
+          <a href="/materials/" className="btn btn-dark">Полезное для старта →</a>
         </div>
         <div className="bento bento-courses reveal-stagger">
           {home.courses.map((c, i) => (
@@ -131,7 +140,10 @@ export default function Home() {
 
       {/* Дополнительные услуги */}
       <section className="sec" id="studio" aria-labelledby="studio-h">
-        <h2 id="studio-h" className="h2 sec-title reveal">Дополнительные услуги</h2>
+        <div className="sec-head reveal">
+          <h2 id="studio-h" className="h2">Дополнительные услуги</h2>
+          <a href="/studio/" className="btn btn-dark">Подробнее о студии →</a>
+        </div>
         <div className="bento bento-services reveal-stagger">
           {home.services.map((s) => (
             <div key={s.name} className={`tile ${s.accent ? "tile-blue" : "tile-white"} service`}>
