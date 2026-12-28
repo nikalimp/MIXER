@@ -1,7 +1,4 @@
-# PR агента: проверка → автослияние → выкладка (deploy-kit pr.yml + site.yml). Стандарт — «Публикация — стандарт» §4.
-# Ветка claude/* с зелёным check сливается сама и сразу выкладывается этим же запуском:
-# слияние токеном GITHUB_TOKEN не запускает deploy.yml. Метка needs-nik или правка .github/ и publish.json — ждёт Ника.
-# Значения with: у job deploy — те же, что в deploy.yml (паспорт publish.json).
+# Слияние через GITHUB_TOKEN не запускает deploy.yml. Проверяем прод в этом же запуске.
 name: PR
 on:
   pull_request:
@@ -13,9 +10,28 @@ jobs:
     uses: nikalimp/deploy-kit/.github/workflows/pr.yml@main
     with:
       site_dir: "."
+  changes:
+    runs-on: ubuntu-latest
+    permissions: { pull-requests: read }
+    outputs:
+      deploy: ${{ steps.files.outputs.deploy }}
+    steps:
+      - id: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/${{ github.event.number }}/files" \
+            --jq '.[] | (.filename, .previous_filename // empty)' > files.txt
+          test -s files.txt
+          if grep -qvE '^([.]github/workflows/|specs/|[^/]+[.]md$)' files.txt; then
+            echo 'deploy=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'deploy=false' >> "$GITHUB_OUTPUT"
+          fi
   deploy:
-    needs: pr
-    if: needs.pr.outputs.merged == 'true'
+    needs: [pr, changes]
+    if: needs.pr.outputs.merged == 'true' && needs.changes.outputs.deploy == 'true'
     concurrency: { group: deploy, cancel-in-progress: false }
     permissions: { contents: write }
     uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
@@ -25,7 +41,6 @@ jobs:
       site_dir: "."
       out_dir: out
       url: https://mixerekb.ru
-    # папки на сервере — прямо здесь, не в секретах: так боевая и тестовая выкладки не перепутаются
     secrets:
       FTP_HOST: ${{ secrets.FTP_HOST }}
       FTP_USER: ${{ secrets.FTP_USER }}
@@ -35,34 +50,11 @@ jobs:
       NOTIFY_CHAT_ID: ${{ secrets.NOTIFY_CHAT_ID }}
       # секреты формы заявок хранятся по одному (LEAD_BOT_TOKEN, LEAD_CHAT_ID) и передаются в сборку одной строкой через BUILD_ENV
       BUILD_ENV: ${{ format('LEAD_BOT_TOKEN={0};LEAD_CHAT_ID={1}', secrets.LEAD_BOT_TOKEN, secrets.LEAD_CHAT_ID) }}
-  # Тестовая копия на техническом домене — та же версия, параллельно с боевой (стандарт «Боевой + тестовый»).
-  # Сборка с NEXT_PUBLIC_STAGING=1: noindex, robots Disallow, без Метрики, плашка «Тестовая версия», заявки с пометкой [ТЕСТ].
-  # Идёт после боевой: IndexNow сравнивает с уже обновлённым боевым сайтом и ничего лишнего не отправляет.
-  staging:
-    needs: [pr, deploy]
-    if: needs.pr.outputs.merged == 'true'
-    concurrency: { group: deploy-staging, cancel-in-progress: false }
-    permissions: { contents: write }
-    uses: nikalimp/deploy-kit/.github/workflows/site.yml@main
-    with:
-      ref: main
-      adapter: ssh-ftp
-      site_dir: "."
-      out_dir: out
-      url: https://mixer.nikalimp.ru
-      build_command: NEXT_PUBLIC_STAGING=1 npm run build
-      pagespeed: ""
-    secrets:
-      FTP_HOST: ${{ secrets.FTP_HOST }}
-      FTP_USER: ${{ secrets.FTP_USER }}
-      FTP_PASS: ${{ secrets.FTP_PASS }}
-      FTP_DIR: ${{ 'www/mixer.nikalimp.ru/' }}
-      NOTIFY_BOT_TOKEN: ${{ secrets.NOTIFY_BOT_TOKEN }}
-      NOTIFY_CHAT_ID: ${{ secrets.NOTIFY_CHAT_ID }}
-      # секреты формы заявок хранятся по одному (LEAD_BOT_TOKEN, LEAD_CHAT_ID) и передаются в сборку одной строкой через BUILD_ENV
-      BUILD_ENV: ${{ format('LEAD_BOT_TOKEN={0};LEAD_CHAT_ID={1}', secrets.LEAD_BOT_TOKEN, secrets.LEAD_CHAT_ID) }}
 
-  verify-staging:
-    needs: staging
+  verify-prod:
+    needs: [pr, changes, deploy]
+    if: >-
+      !cancelled() && needs.pr.outputs.merged == 'true' &&
+      (needs.deploy.result == 'success' || needs.changes.outputs.deploy == 'false')
     permissions: {}
-    uses: ./.github/workflows/verify-staging.yml
+    uses: ./.github/workflows/verify-prod.yml
