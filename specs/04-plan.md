@@ -11,8 +11,8 @@
 - JSON-LD: WebSite, EducationalOrganization (адрес, geo, hasMap, parentOrganization СТАЯ), Course ×4, FAQPage.
 
 ## Хостинг и выкладка
-- Тест: **REG.RU, ISPmanager, сайт `mixer.nikalimp.ru`**, deploy-kit `ssh-ftp` (SSH → FTP). Pre-flight — по «Хостинги — что проверено»: сайт в ISPmanager, A-запись поддомена, Let's Encrypt, PHP 8.3, FTP-пользователь, секреты GitHub (`FTP_HOST`, `FTP_USER`, `FTP_PASS`, `FTP_DIR=www/mixer.nikalimp.ru/`). Мастер — `deploy-kit/setup-site.sh`.
-- Боевой: решение Ника до запуска на домене школы.
+Единственный сайт — https://mixerekb.ru/ на REG.RU. GitHub Actions публикует сборку через deploy-kit в `www/mixerekb.ru/`.
 
-## Порядок
-1. Сборка v0.2 (этот PR) → 2. хостинг теста и секреты → 3. выкладка на mixer.nikalimp.ru → 4. проверка на iPhone и Android → 5. ответы клиента (цены, FAQ, реквизиты, материалы) → 6. домен школы, 301 со stayaekb.ru/mixer, Метрика 99510129.
+1. Создай ветку `claude/<задача>` от свежей `origin/main` и открой PR через website-publish.
+2. Дождись проверки и слияния. При изменении сайта GitHub Actions запускает выкладку. Для PR только с документацией и сценариями CI загрузку пропускаем.
+3. Проверь TLS, заголовки страницы, canonical, разрешение индексации и карту сайта через `verify-prod.yml`.

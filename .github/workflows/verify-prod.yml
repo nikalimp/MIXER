@@ -1,0 +1,32 @@
+name: Проверка mixerekb.ru
+on:
+  workflow_call: {}
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Проверить сертификат, содержимое сайта и индексацию
+        shell: bash
+        run: |
+          set -euo pipefail
+          get() {
+            # Не следуем редиректам. curl проверяет имя и цепочку TLS.
+            code=$(curl --silent --show-error --compressed --max-time 25 --retry 1 \
+              --output "$2" --write-out '%{http_code}' "https://mixerekb.ru$1")
+            [[ "$code" == 200 ]] || { echo "::error::$1 вернул HTTP $code"; exit 1; }
+          }
+          get / home.html
+          grep -Eq '<title>[^<]*MIXER' home.html || { echo "::error::Нет заголовка MIXER"; exit 1; }
+          grep -Eq '<h1[^>]*>Школа диджеинга' home.html || { echo "::error::Нет заголовка школы"; exit 1; }
+          grep -Fq '<link rel="canonical" href="https://mixerekb.ru/"' home.html
+          grep -Eq '<meta name="robots" content="index, follow"' home.html
+          get /robots.txt robots.txt
+          grep -Eiq '^Allow:[[:space:]]*/[[:space:]]*$' robots.txt
+          if grep -Eiq '^Disallow:[[:space:]]*/[[:space:]]*$' robots.txt; then
+            echo "::error::robots.txt запрещает обход сайта"
+            exit 1
+          fi
+          get /sitemap.xml sitemap.xml
+          grep -Fq '<loc>https://mixerekb.ru/</loc>' sitemap.xml
