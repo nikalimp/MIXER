@@ -60,3 +60,8 @@ jobs:
       NOTIFY_CHAT_ID: ${{ secrets.NOTIFY_CHAT_ID }}
       # секреты формы заявок хранятся по одному (LEAD_BOT_TOKEN, LEAD_CHAT_ID) и передаются в сборку одной строкой через BUILD_ENV
       BUILD_ENV: ${{ format('LEAD_BOT_TOKEN={0};LEAD_CHAT_ID={1}', secrets.LEAD_BOT_TOKEN, secrets.LEAD_CHAT_ID) }}
+
+  verify-staging:
+    needs: staging
+    permissions: {}
+    uses: ./.github/workflows/verify-staging.yml
