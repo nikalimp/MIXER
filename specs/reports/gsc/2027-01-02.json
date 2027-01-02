@@ -1,0 +1,764 @@
+{
+ "site": "https://mixerekb.ru/",
+ "generated": "2027-01-02T11:18:20.587Z",
+ "period": {
+  "current": [
+   "2026-12-03",
+   "2026-12-30"
+  ],
+  "previous": [
+   "2026-11-05",
+   "2026-12-02"
+  ]
+ },
+ "totals": {
+  "current": {
+   "clicks": 34,
+   "impressions": 221,
+   "ctr": 15.38,
+   "position": 6.5
+  },
+  "previous": {
+   "clicks": 11,
+   "impressions": 51,
+   "ctr": 21.57,
+   "position": 6.1
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-12-03",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 2,
+   "impressions": 6,
+   "ctr": 33.33,
+   "position": 4.7
+  },
+  {
+   "date": "2026-12-05",
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 14.29,
+   "position": 7.1
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 13.6
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 17.4
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 1,
+   "impressions": 9,
+   "ctr": 11.11,
+   "position": 7
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 2,
+   "impressions": 12,
+   "ctr": 16.67,
+   "position": 6.3
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 20,
+   "position": 6.2
+  },
+  {
+   "date": "2026-12-12",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "date": "2026-12-13",
+   "clicks": 2,
+   "impressions": 11,
+   "ctr": 18.18,
+   "position": 4.4
+  },
+  {
+   "date": "2026-12-14",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "date": "2026-12-15",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 5.6
+  },
+  {
+   "date": "2026-12-16",
+   "clicks": 5,
+   "impressions": 16,
+   "ctr": 31.25,
+   "position": 2.1
+  },
+  {
+   "date": "2026-12-17",
+   "clicks": 2,
+   "impressions": 8,
+   "ctr": 25,
+   "position": 2.5
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 2,
+   "impressions": 9,
+   "ctr": 22.22,
+   "position": 5.6
+  },
+  {
+   "date": "2026-12-19",
+   "clicks": 2,
+   "impressions": 8,
+   "ctr": 25,
+   "position": 2.8
+  },
+  {
+   "date": "2026-12-20",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.8
+  },
+  {
+   "date": "2026-12-21",
+   "clicks": 2,
+   "impressions": 11,
+   "ctr": 18.18,
+   "position": 3.2
+  },
+  {
+   "date": "2026-12-22",
+   "clicks": 1,
+   "impressions": 6,
+   "ctr": 16.67,
+   "position": 7
+  },
+  {
+   "date": "2026-12-23",
+   "clicks": 3,
+   "impressions": 10,
+   "ctr": 30,
+   "position": 4.2
+  },
+  {
+   "date": "2026-12-24",
+   "clicks": 3,
+   "impressions": 9,
+   "ctr": 33.33,
+   "position": 3.2
+  },
+  {
+   "date": "2026-12-25",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 11.2
+  },
+  {
+   "date": "2026-12-26",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 3.8
+  },
+  {
+   "date": "2026-12-27",
+   "clicks": 1,
+   "impressions": 14,
+   "ctr": 7.14,
+   "position": 4.6
+  },
+  {
+   "date": "2026-12-28",
+   "clicks": 1,
+   "impressions": 8,
+   "ctr": 12.5,
+   "position": 3.9
+  },
+  {
+   "date": "2026-12-29",
+   "clicks": 2,
+   "impressions": 4,
+   "ctr": 50,
+   "position": 3
+  },
+  {
+   "date": "2026-12-30",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  }
+ ],
+ "pages": [
+  {
+   "key": "https://mixerekb.ru/",
+   "clicks": 34,
+   "impressions": 220,
+   "ctr": 15.45,
+   "position": 6.5,
+   "prev": {
+    "clicks": 11,
+    "impressions": 48,
+    "ctr": 22.92,
+    "position": 5.9
+   }
+  },
+  {
+   "key": "https://mixerekb.ru/privacy-policy/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7,
+   "prev": {
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 6
+   }
+  }
+ ],
+ "pages90": [
+  {
+   "page": "https://mixerekb.ru/",
+   "clicks": 45,
+   "impressions": 268,
+   "ctr": 16.79,
+   "position": 6.4
+  },
+  {
+   "page": "https://mixerekb.ru/privacy-policy/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 6.3
+  }
+ ],
+ "pagesLost": [],
+ "queries": [
+  {
+   "key": "школа диджеинга екатеринбург",
+   "clicks": 4,
+   "impressions": 14,
+   "ctr": 28.57,
+   "position": 4.4,
+   "prev": {
+    "clicks": 1,
+    "impressions": 9,
+    "ctr": 11.11,
+    "position": 6.8
+   }
+  },
+  {
+   "key": "didactic seeder near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "didactic sty near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "difficult maestro near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "djing classes near me",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "mixing classes near me",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 1,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 1
+   }
+  },
+  {
+   "key": "диджеинг обучение",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12,
+   "prev": null
+  },
+  {
+   "key": "диджей обучение",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 14,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   }
+  },
+  {
+   "key": "диджей студия",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96,
+   "prev": null
+  },
+  {
+   "key": "диджей учиться",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17,
+   "prev": null
+  },
+  {
+   "key": "контакты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "курсы диджеев",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "курсы диджеинга",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5,
+   "prev": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8
+   }
+  },
+  {
+   "key": "курсы по диджеингу",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "мастер класс по диджеингу",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92,
+   "prev": null
+  },
+  {
+   "key": "мастер-класс по диджеингу",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   }
+  },
+  {
+   "key": "обучение диджеингу",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "обучение на диджея",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "школа диджеев",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "школа диджеинга",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.3,
+   "prev": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   }
+  },
+  {
+   "key": "школа диджеинга краснодар",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 71.5,
+   "prev": null
+  }
+ ],
+ "pageQueries": [
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "школа диджеинга екатеринбург",
+   "clicks": 4,
+   "impressions": 14,
+   "ctr": 28.57,
+   "position": 4.4
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "didactic seeder near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "didactic sty near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "difficult maestro near me",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "djing classes near me",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "mixing classes near me",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "диджеинг обучение",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "диджей обучение",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "диджей студия",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 96
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "диджей учиться",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "контакты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "курсы диджеев",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "курсы диджеинга",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "курсы по диджеингу",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "мастер класс по диджеингу",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "мастер-класс по диджеингу",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "обучение диджеингу",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "обучение на диджея",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "школа диджеев",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "школа диджеинга",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.3
+  },
+  {
+   "page": "https://mixerekb.ru/",
+   "query": "школа диджеинга краснодар",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 71.5
+  }
+ ],
+ "devices": [
+  {
+   "device": "MOBILE",
+   "clicks": 26,
+   "impressions": 145,
+   "ctr": 17.93,
+   "position": 6.3
+  },
+  {
+   "device": "DESKTOP",
+   "clicks": 8,
+   "impressions": 75,
+   "ctr": 10.67,
+   "position": 7
+  },
+  {
+   "device": "TABLET",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  }
+ ],
+ "countries": [
+  {
+   "country": "rus",
+   "clicks": 34,
+   "impressions": 220,
+   "ctr": 15.45,
+   "position": 6.5
+  },
+  {
+   "country": "deu",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  }
+ ],
+ "searchAppearance": [],
+ "sitemaps": [],
+ "sitemapUrls": 3,
+ "pagesWithImpressions": 2,
+ "bySection": {
+  "/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 34,
+   "impressions": 220
+  },
+  "/studio/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/materials/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/privacy-policy/": {
+   "urls": 0,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 4
+  }
+ },
+ "coverage": {
+  "Страница отправлена и проиндексирована": 2,
+  "URL неизвестен Google": 2
+ },
+ "inspections": [
+  {
+   "url": "https://mixerekb.ru/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-13T10:01:48Z",
+   "googleCanonical": "https://mixerekb.ru/",
+   "userCanonical": "https://mixerekb.ru/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://mixerekb.ru/privacy-policy/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-05T08:07:00Z",
+   "googleCanonical": "https://mixerekb.ru/privacy-policy/",
+   "userCanonical": "https://mixerekb.ru/privacy-policy/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://mixerekb.ru/studio/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://mixerekb.ru/materials/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  }
+ ]
+}
